@@ -16,7 +16,6 @@ The following maps our current state of development. Where applicable, we expect
 | Local storage of variable values                                | 🕒 | ✅ | ✅ | ➖ |
 | Overlay UI with variable editing controls                       | ✅ | ✅ | ✅ | 🕒 |
 | Cloud integration (Sync values across devices)                  | ❌ | ✅ | 🕒 | 🕒 |
-| Triggers **`[to be deprecated]`**                               | ✅ <sup>**2**</sup> | ➖ | ➖ | ➖ |
 | Create variables from web remote                                | ❌ | ❌ | ❌ | ❌ |
 | Override configuration of existing variables from web remote    | ❌ | ❌ | ❌ | ❌ |
 | Integration with design tools (Sketch et al.)                   | ❌ | ❌ | ❌ | ❌ |
@@ -26,5 +25,3 @@ The following maps our current state of development. Where applicable, we expect
 Notes:
 
 <sup>1</sup> Android's SeekBar only supports integers, we're working on finding a solution that lets us use floats or implement our own.
-
-<sup>2</sup> Triggers to be deprecated (see issue [#5](https://github.com/material-foundation/material-remixer/issues/5)).
