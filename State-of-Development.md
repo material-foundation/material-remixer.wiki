@@ -15,9 +15,10 @@ The following maps our current state of development. Where applicable, we expect
 | Number variable                                                 | 🕒 <sup>**1**</sup> | ✅ | ✅| ➖ |
 | Local storage of variable values                                | 🕒 | ✅ | ✅ | ➖ |
 | Overlay UI with variable editing controls                       | ✅ | ✅ | ✅ | 🕒 |
-| Cloud integration (Sync values across devices)                  | ❌ | ✅ | 🕒 | 🕒 |
+| Web Remote Controller                                           | 🕒 | 🕒 | 🕒 | 🕒 |
 | Create variables from web remote                                | ❌ | ❌ | ❌ | ❌ |
 | Override configuration of existing variables from web remote    | ❌ | ❌ | ❌ | ❌ |
+| Cloud integration (Sync values across devices)                  | ❌ | ✅ | 🕒 | 🕒 |
 | Integration with design tools (Sketch et al.)                   | ❌ | ❌ | ❌ | ❌ |
 | Production mode                                                 | ❌ | ❌ | ❌ | ❌ |
 
