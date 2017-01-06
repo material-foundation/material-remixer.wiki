@@ -12,8 +12,8 @@ The following maps our current state of development. Where applicable, we expect
 | String variable                                                 | ✅ | ✅ | ✅ | ➖ |
 | Boolean variable                                                | ✅ | ✅ | ✅ | ➖ |
 | Color variable                                                  | ✅ | ✅ | ✅ | ➖ |
-| Number variable                                                 | 🕒 <sup>**1**</sup> | ✅ | ✅| ➖ |
-| Local storage of variable values                                | 🕒 | ✅ | ✅ | ➖ |
+| Number variable                                                 | ✅  | ✅ | ✅| ➖ |
+| Local storage of variable values                                | ✅ | ✅ | ✅ | ➖ |
 | Overlay UI with variable editing controls                       | ✅ | ✅ | ✅ | 🕒 |
 | Web Remote Controller                                           | 🕒 | 🕒 | 🕒 | 🕒 |
 | Create variables from web remote                                | ❌ | ❌ | ❌ | ❌ |
@@ -21,8 +21,3 @@ The following maps our current state of development. Where applicable, we expect
 | Cloud integration (Sync values across devices)                  | ❌ | ✅ | 🕒 | 🕒 |
 | Integration with design tools (Sketch et al.)                   | ❌ | ❌ | ❌ | ❌ |
 | Production mode                                                 | ❌ | ❌ | ❌ | ❌ |
-
-
-Notes:
-
-<sup>1</sup> Android's SeekBar only supports integers, we're working on finding a solution that lets us use floats or implement our own.
