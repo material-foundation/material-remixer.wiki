@@ -1,5 +1,3 @@
-# Roadmap
-
 The following is a list of features planned for future Remixer versions. Visit the [State of Development](https://github.com/material-foundation/material-remixer/wiki/State-of-Development) for the status of development for each platform.
 
 ## Modes of operation
