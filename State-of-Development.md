@@ -9,13 +9,13 @@ The following maps our current state of development. Where applicable, we expect
 
 | Feature | [Android](https://github.com/material-foundation/material-remixer-android)| [iOS](https://github.com/material-foundation/material-remixer-ios/) | [Web](https://github.com/material-foundation/material-remixer-web) | Web Remote |
 |:----------------------------------------------------------------|:--:|:--:|:--:|:--:|
-| String variable                                                 | ✅ | ✅ | ✅ | ➖ |
-| Boolean variable                                                | ✅ | ✅ | ✅ | ➖ |
-| Color variable                                                  | ✅ | ✅ | ✅ | ➖ |
-| Number variable                                                 | ✅  | ✅ | ✅| ➖ |
-| Local storage of variable values                                | ✅ | ✅ | ✅ | ➖ |
-| Overlay UI with variable editing controls                       | ✅ | ✅ | ✅ | 🕒 |
-| Web Remote Controller                                           | 🕒 | 🕒 | 🕒 | 🕒 |
+| String variable                                                 | ✅ | ✅ | ✅ | ✅ |
+| Boolean variable                                                | ✅ | ✅ | ✅ | ✅ |
+| Color variable                                                  | ✅ | ✅ | ✅ | ✅ |
+| Number variable                                                 | ✅  | ✅ | ✅| ✅ |
+| Local storage of variable values                                | ✅ | ✅ | ✅ | ✅ |
+| Overlay UI with variable editing controls                       | ✅ | ✅ | ✅ | ✅ |
+| Web Remote Controller                                           | 🕒 | 🕒 | ✅ | ✅ |
 | Create variables from web remote                                | ❌ | ❌ | ❌ | ❌ |
 | Override configuration of existing variables from web remote    | ❌ | ❌ | ❌ | ❌ |
 | Cloud integration (Sync values across devices)                  | ❌ | ✅ | 🕒 | 🕒 |
