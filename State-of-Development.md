@@ -7,7 +7,7 @@ The following maps our current state of development. Where applicable, we expect
 &nbsp;&nbsp;&nbsp;➖ = not applicable
 </sub>
 
-| Feature | [Android](https://github.com/material-foundation/material-remixer-android)| [iOS](https://github.com/material-foundation/material-remixer-ios/) | [Web](https://github.com/material-foundation/material-remixer-web) | Web Remote |
+| Feature | [Android](https://github.com/material-foundation/material-remixer-android)| [iOS](https://github.com/material-foundation/material-remixer-ios/) | [Web](https://github.com/material-foundation/material-remixer-web) | [Web Remote](https://github.com/material-foundation/material-remixer-remote-web) |
 |:----------------------------------------------------------------|:--:|:--:|:--:|:--:|
 | String variable                                                 | ✅ | ✅ | ✅ | ✅ |
 | Boolean variable                                                | ✅ | ✅ | ✅ | ✅ |
